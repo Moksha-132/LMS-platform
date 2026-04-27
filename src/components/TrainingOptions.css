@@ -1,0 +1,122 @@
+.training-options {
+  padding: 6rem 0;
+  background-color: var(--bg-main);
+}
+
+.training-header {
+  margin-bottom: 4rem;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.training-badge {
+  display: inline-flex;
+  padding: 0.35rem 1.25rem;
+  border-radius: 9999px;
+  background: var(--color-primary-light);
+  color: var(--text-light);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+  border: 1px solid var(--color-primary-light);
+}
+
+.training-header .section-title {
+  font-size: 2.5rem;
+  color: var(--text-primary);
+  line-height: 1.2;
+  margin-bottom: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.training-header .section-subtitle {
+  font-size: 1.125rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.training-grid-5 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.training-card-modern {
+  flex: 0 0 calc(33.333% - 1.35rem);
+  background: var(--bg-card);
+  border: 1px solid var(--bg-border-light);
+  border-radius: 20px;
+  overflow: hidden;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02);
+  display: flex;
+  flex-direction: column;
+}
+
+.training-card-modern:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.04);
+}
+
+.training-card-image-wrapper {
+  background: var(--bg-card-alt);
+  padding: 1.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid var(--bg-border-light);
+  height: 140px;
+}
+
+.training-icon-placeholder {
+  color: var(--color-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-card);
+  border-radius: 50%;
+  width: 72px;
+  height: 72px;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.training-card-modern:hover .training-icon-placeholder {
+  transform: scale(1.05);
+}
+
+.training-card-content {
+  padding: 1.5rem;
+  flex-grow: 1;
+}
+
+.training-card-content .training-title {
+  font-size: 1.25rem;
+  color: var(--text-primary);
+  margin-bottom: 0.75rem;
+  font-weight: 700;
+}
+
+.training-card-content .training-description {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+@media (max-width: 1024px) {
+  .training-card-modern {
+    flex: 0 0 calc(50% - 1rem);
+  }
+}
+
+@media (max-width: 768px) {
+  .training-card-modern {
+    flex: 0 0 100%;
+  }
+}

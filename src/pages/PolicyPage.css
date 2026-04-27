@@ -1,0 +1,133 @@
+.policy-page {
+  padding-top: 80px; /* Account for fixed navbar */
+  background-color: var(--bg-secondary); /* Light gray background matching screenshot */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.policy-container {
+  max-width: 900px;
+  margin: 3rem auto 5rem auto;
+  padding: 0 1.5rem;
+  width: 100%;
+}
+
+.policy-card {
+  background: var(--bg-card);
+  border-radius: 20px;
+  padding: 4rem 5rem;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.04);
+  border: 1px solid var(--bg-border-light);
+}
+
+.policy-title {
+  font-size: 2.8rem;
+  color: var(--text-primary);
+  margin-bottom: 0.75rem;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.policy-date {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  margin-bottom: 3rem;
+}
+
+.policy-body {
+  color: var(--text-primary);
+}
+
+.policy-body p {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+}
+
+.policy-body h2 {
+  font-size: 1.6rem;
+  color: var(--text-primary);
+  margin-top: 3.5rem;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.policy-body h3 {
+  font-size: 1.25rem;
+  color: var(--text-primary);
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.policy-body ul {
+  margin-bottom: 1.5rem;
+  padding-left: 1.5rem;
+}
+
+.policy-body li {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.policy-body a {
+  color: var(--color-accent);
+  text-decoration: none;
+}
+
+.policy-body a:hover {
+  text-decoration: underline;
+  color: var(--color-accent-dark);
+}
+
+.policy-contact-boxes {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.policy-contact-box {
+  background: #0f172a;
+  border: 1px solid #1e293b;
+  border-radius: 12px;
+  padding: 1.5rem;
+  flex: 1;
+  min-width: 200px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.policy-contact-box strong {
+  color: #eab308;
+  font-size: 0.75rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.policy-contact-box a, .policy-contact-box span {
+  color: #e2e8f0;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.policy-contact-box a:hover {
+  color: #eab308;
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .policy-card {
+    padding: 2.5rem 1.5rem;
+  }
+  
+  .policy-title {
+    font-size: 2.2rem;
+  }
+}
